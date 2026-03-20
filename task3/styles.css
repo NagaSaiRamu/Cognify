@@ -1,0 +1,21 @@
+*{
+    background-color: antiquewhite;
+    margin: none;
+    padding: 2px 3px 4px 5px;
+}
+
+h1{
+    color: blue;
+    background-color: rgb(113, 198, 77);
+}
+
+@media (max-width :700px) {
+    h1{
+        background-color: aqua;
+    }
+}
+@media (max-width:500px) {
+    h1{
+        background-color: white;
+    }
+}

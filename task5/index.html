@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="weather">
+            <input id="textInput" class="textInput" type="text" placeholder="Enter Your City">
+            <img class="search" src="/search.png" onclick="getweather()">
+        </div>
+        <div class= "searchResult" id="searchResult">
+            <div class="box1">
+                <img src="/weather1.png">
+                <span>Vijayawada</span>
+            </div>
+            <div class="box">
+                <img src="/temp1.png">
+                <span>Temperature :29</span>
+            </div>
+            <div class="box">
+                <img src="/wind1.png">
+                <span>Wind Speed : 5.5 m/sec</span>
+            </div>
+            <div class="box">
+                <img src="/weather1.png">
+                <span>weather : Clouds</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
